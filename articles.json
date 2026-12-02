@@ -614,5 +614,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Lifts, Nine Cues: What I Actually Say to Competitive Athletes",
+    "slug": "squat-bench-deadlift-technique-cues",
+    "meta_description": "The squat, bench and deadlift technique cues I use with competitive athletes, why most cue lists fail, and the one cue per lift worth keeping.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Rachel Turner",
+    "image": "https://images.pexels.com/photos/1092885/pexels-photo-1092885.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "journals.lww.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Simone Biles Stepped Back in Tokyo, and Coaches Finally Had to Listen",
+    "slug": "simone-biles-tokyo-mental-load-training",
+    "meta_description": "Simone Biles withdrew at the 2021 Tokyo Games. A coach explains what it changed about mental load, readiness checks and how we train competitive athletes.",
+    "date": "March 04, 2021",
+    "date_iso": "2021-03-04",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/5916581/pexels-photo-5916581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "olympics.com",
+      "bjsm.bmj.com",
+      "ncaa.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
