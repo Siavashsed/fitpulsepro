@@ -666,5 +666,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stretching Won't Save Your Knees, Strength Through Range Will",
+    "slug": "mobility-vs-flexibility-performance-injury",
+    "meta_description": "Mobility and flexibility aren't the same thing. A coach explains which one improves performance and injury resilience, with research and drills.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/31480229/pexels-photo-31480229.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "mdpi.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
