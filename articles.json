@@ -683,5 +683,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First 5K Won't Eat Your Muscle If You Run Smart",
+    "slug": "first-5k-without-losing-muscle",
+    "meta_description": "Training for your first 5K without losing muscle comes down to run volume, protein, and lift timing. Here's the plan I use with athletes.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/5038834/pexels-photo-5038834.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "nhs.uk",
+      "bjsm.bmj.com"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
