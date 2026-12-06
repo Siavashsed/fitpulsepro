@@ -701,5 +701,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Motivation Quits Around Week Three. Your Training Shouldn't Follow It Out the Door.",
+    "slug": "stay-consistent-training-without-motivation",
+    "meta_description": "Motivation fades for everyone. Here's a science-based system for staying consistent with training on the days you feel nothing at all.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Petros Halas",
+    "image": "https://images.pexels.com/photos/20556211/pexels-photo-20556211.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "onlinelibrary.wiley.com",
+      "doi.org",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
