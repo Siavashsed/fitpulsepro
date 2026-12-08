@@ -737,5 +737,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Warm-Up Should Take 10 Minutes, Not 30 or Zero",
+    "slug": "ten-minute-warm-up-routine",
+    "meta_description": "A coach's 10-minute warm-up routine: raise your temperature, mobilize, activate, then ramp up. Built from 10 years training competitive athletes.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/39757465/pexels-photo-39757465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "bmj.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
