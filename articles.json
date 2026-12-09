@@ -755,5 +755,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Hours a Week Is Enough to Build Real Athleticism",
+    "slug": "real-world-athleticism-non-athletes",
+    "meta_description": "Real-world athleticism takes three hours a week of heavy strength, fast power work, and honest conditioning. Here's the exact split I use with clients.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/38506827/pexels-photo-38506827.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "health.gov",
+      "bjsm.bmj.com",
+      "thelancet.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Lululemon Just Paid $500 Million for a Mirror. Your Gym Is Next.",
+    "slug": "lululemon-mirror-500-million-home-fitness",
+    "meta_description": "Lululemon's $500 million Mirror deal is a verdict on home fitness. A coach explains what it means for how you train when the gyms stay shut.",
+    "date": "August 22, 2020",
+    "date_iso": "2020-08-22",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/7520202/pexels-photo-7520202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "corporate.lululemon.com",
+      "acpjournals.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
