@@ -807,5 +807,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Cardio Burns Less Fat Than Your Watch Says It Does",
+    "slug": "why-cardio-alone-never-burns-fat",
+    "meta_description": "Why cardio alone never results in significant fat loss: compensation, muscle loss and appetite, plus what a coach with 10 years of experience does instead.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/703014/pexels-photo-703014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.plos.org",
+      "cell.com",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
