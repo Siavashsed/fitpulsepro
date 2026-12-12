@@ -825,5 +825,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Progressive Overload Beats Every Program Hack I've Ever Tried",
+    "slug": "progressive-overload-explained-long-term",
+    "meta_description": "Progressive overload explained by a coach who has seen it all: how to add load, reps and volume so your lifts keep climbing for years.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/3916768/pexels-photo-3916768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
