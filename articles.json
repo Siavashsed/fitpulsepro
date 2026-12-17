@@ -875,5 +875,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Protein Intake Has an Answer, and It's 1.6 Grams Per Kilo",
+    "slug": "protein-intake-1-6-grams-per-kilo",
+    "meta_description": "How much protein you need to build muscle: 1.6 g per kg is where the gains level off. What the research says, where it gets murky, and how to hit it.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/32371267/pexels-photo-32371267.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "hsph.harvard.edu",
+      "jissn.biomedcentral.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Peloton Cuts 2,800 Jobs, and the Home Fitness Gold Rush Ends",
+    "slug": "peloton-layoffs-2022-home-fitness-reset",
+    "meta_description": "Peloton's February 2022 layoffs and CEO exit show equipment doesn't build habits. A coach's read on what the reset means for your training.",
+    "date": "December 31, 2022",
+    "date_iso": "2022-12-31",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/38346792/pexels-photo-38346792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "thelancet.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
