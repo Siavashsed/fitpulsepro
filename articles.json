@@ -911,5 +911,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 500-Calorie Deficit Is Fine. Your Plan For Hunger Isn't",
+    "slug": "sustainable-calorie-deficit-without-misery-2",
+    "meta_description": "A sustainable calorie deficit is small, protein-heavy and planned around hunger. Here's what I've seen work with athletes and what quietly fails.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/13422402/pexels-photo-13422402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "nature.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
