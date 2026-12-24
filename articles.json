@@ -945,5 +945,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Six Months In, Your Logbook Changes More Than Your Mirror",
+    "slug": "six-months-training-real-results",
+    "meta_description": "What six months of consistent training looks like: clear strength gains, modest muscle, uneven progress and a few bad weeks. Here's how to judge yours.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/19929541/pexels-photo-19929541.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "onlinelibrary.wiley.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Kipchoge Ran 1:59, and the Shoes Deserve a Hard Look",
+    "slug": "kipchoge-159-marathon-shoe-debate-2019",
+    "meta_description": "Kipchoge's 1:59 marathon in Vienna is real human brilliance with serious help. What the shoes, pacers and science mean for your training.",
+    "date": "July 20, 2019",
+    "date_iso": "2019-07-20",
+    "author": "Rachel Turner",
+    "image": "https://images.pexels.com/photos/18409437/pexels-photo-18409437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ineos.com",
+      "worldathletics.org",
+      "chicagomarathon.com",
+      "link.springer.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
