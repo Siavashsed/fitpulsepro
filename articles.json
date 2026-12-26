@@ -982,5 +982,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Train Each Muscle Twice a Week, Then Count Your Sets",
+    "slug": "how-often-train-each-muscle-group",
+    "meta_description": "How often should you train each muscle group? Twice a week suits most lifters, but weekly hard sets matter more. Here's how to split them.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Rachel Stone",
+    "image": "https://images.pexels.com/photos/15373906/pexels-photo-15373906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
