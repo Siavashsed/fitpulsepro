@@ -1048,5 +1048,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Concurrent Training Works Until You Run Hard Before Squats",
+    "slug": "concurrent-training-running-and-lifting",
+    "meta_description": "Concurrent training lets you run and lift without losing strength if you control run intensity, order and the gap between sessions.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Brendan Ahearn",
+    "image": "https://images.pexels.com/photos/669582/pexels-photo-669582.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
