@@ -1064,5 +1064,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Concurrent Training Won't Wreck Your Squat. A Sloppy Week Will.",
+    "slug": "concurrent-training-endurance-without-losing-strength",
+    "meta_description": "Concurrent training builds endurance without costing strength if you control running volume, intensity and the hours between sessions.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Rachel Turner",
+    "image": "https://images.pexels.com/photos/16966305/pexels-photo-16966305.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "48,440 COVID Patients Just Made the Case Against Sitting Still",
+    "slug": "2021-inactivity-covid-risk-study",
+    "meta_description": "An April 2021 study of 48,440 COVID patients tied physical inactivity to higher hospitalization and death risk. Here's what it means.",
+    "date": "October 04, 2021",
+    "date_iso": "2021-10-04",
+    "author": "Brendan Ahearn",
+    "image": "https://images.pexels.com/photos/6455656/pexels-photo-6455656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bjsm.bmj.com",
+      "who.int"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
